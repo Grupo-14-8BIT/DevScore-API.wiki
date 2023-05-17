@@ -10,7 +10,10 @@ Home:
 ![image](https://github.com/Grupo-14-8BIT/DevScore-API/assets/107894835/f555456c-d191-4955-b3da-b1be4492354e)
 
 Perfil:
-![image](https://github.com/Grupo-14-8BIT/DevScore-API/assets/107894835/2098e7bf-b72d-495b-8260-cc088ab08f69)
 
-Projetos:
+![image](https://github.com/Grupo-14-8BIT/DevScore-API/assets/107894835/2098e7bf-b72d-495b-8260-cc088ab08f69)
+![image](https://github.com/Grupo-14-8BIT/DevScore-API/assets/107894835/b21912f1-f55a-4867-b2b2-4f95a9ade02a)
+![image](https://github.com/Grupo-14-8BIT/DevScore-API/assets/107894835/4680dcee-c785-4b6e-8e21-e1ffe2e25256)
+![image](https://github.com/Grupo-14-8BIT/DevScore-API/assets/107894835/9af1080b-5433-48a2-9f5c-a4c07f0fc439)
+
 
